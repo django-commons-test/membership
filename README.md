@@ -65,6 +65,12 @@ They are people who generally maintain the project.
 The [project-name]-admins gives you permissions to administrate the GitHub repo and release new versions to PyPI.
 This may be the same group of people that are on [project-name]-commiters.
 
+Two organization-wide teams exist so groups of people can be reached in one place. Their
+membership is kept up to date automatically and grants no repository permissions:
+
+- dc-all-members contains every member of the organization.
+- dc-project-admins contains everyone who is on at least one [project-name]-admins team.
+
 ### Who can work on a project?
 
 Anyone can fork any project and work on any issue. All projects within Django Commons are community
